@@ -1,5 +1,3 @@
-# General information
-
 ## Description
 
 This project's objective is to modelize and display the oscillations of several simple pendulums under the effect of a random wind.

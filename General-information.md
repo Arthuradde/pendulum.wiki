@@ -11,6 +11,17 @@ The server is a NodeJS application with an Express framework. It has been develo
 
 The client is an HTML page with css styling and javascript script. It has been developped on Mozilla firefox 83.0 and tested on Edge 87.0, and displayed on 15" screens.
 
+## Structure
+  * `server` Server module
+      * `pendulum.js` Entry point of the server
+      * `simulation.js` Module managing the position and physics of the pendulum
+      * `launch.bat` Windows script to manage the servers
+      * `node_modules``package.json``package-lock.json` Files of the base nodeJS application
+
+  * `client` Client module
+      * `index.html` Client page
+      * `style.css` Style sheet of the web page
+      * `scripts.js` Scripts of the client
 
 ## Usage
 

@@ -13,7 +13,7 @@ Return the x and y position corresponding to those parameters.
 | maximum_wind_factor | Maximum absolute value of the wind |
 
 #### Request response
-Same as the GET /position request
+Same as the `GET /position request`
 | Name | Description |
 | :------------- | :----------: |
 | x_position | Position on the x-axis |
@@ -37,5 +37,11 @@ Get the current position of the pendulum, along with the wind factor.
 
 ### POST /simulation/play
 
+#### Description
+Start the simulation, or resume it if it had been paused.
+The starting parameters must have been set with `POST /parameters` first 
+
 ### POST /simulation/pause
 
+#### Description
+Pause the simulation

@@ -2,8 +2,8 @@ Welcome to the pendulum wiki!
 
 The information you're searching for should be in one of those page:
 
-* [[General Information|General-information]]: About technologies used, application usage and network configuration
+* [[General Information|General-information]]
 
-* [[Server documentation|Server documentation]]: About the REST API
+* [[REST API|REST-API]]
 
-* [[Client documentation|Client documentation]]: About the client interface
+* [[Client Interface|Client-Interface]]

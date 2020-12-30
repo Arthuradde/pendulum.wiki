@@ -39,9 +39,23 @@ Get the current position of the pendulum, along with the wind factor.
 
 #### Description
 Start the simulation, or resume it if it had been paused.
-The starting parameters must have been set with `POST /parameters` first 
+The starting parameters must have been set with `POST /parameters` first.
 
 ### POST /simulation/pause
 
 #### Description
 Pause the simulation
+
+### POST /pythonScript
+
+#### Description
+Send the simulation parameters to generate a python script.
+The resulting python script will be created in the server folder under the name `simulation.py`
+
+#### Request body
+| Name | Description |
+| :------------- | :----------: |
+| initial_angular_offset | Starting angle of the pendulum |
+| mass | Mass of the pendulum |
+| string_length | Length of the string |
+| maximum_wind_factor | Maximum absolute value of the wind |

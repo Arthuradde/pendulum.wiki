@@ -2,8 +2,8 @@ Welcome to the pendulum wiki!
 
 The information you're searching for should be in one of those page:
 
-* [General Information](wiki/General-information)
+* [[General Information|General-information]]
 
-* Server documentation
+* [[Server documentation|Server documentation]]
 
-* Client documentation
+* [[Client documentation|Client documentation]]
